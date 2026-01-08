@@ -78,4 +78,3 @@ input[type="range"] { width: min(420px, 88vw); }
 
 .kbd { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; background: rgba(0,0,0,.06); padding:1px 6px; border-radius:8px; }
 
-/* keep file minimal — layout & theme only */

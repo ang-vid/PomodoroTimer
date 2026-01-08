@@ -10,40 +10,29 @@
 <body>
     <div class="wrap">
         <div class="card" id="card">
-            <!-- HUD buttons removed per request -->
             <div class="modes">
                 <button id="modePomodoro" class="mode active">Pomodoro</button>
                 <button id="modeLong" class="mode">Long break</button>
                 <button id="modeShort" class="mode">Short break</button>
             </div>
 
-            <!-- SVG TIMER -->
             <svg id="svg" viewBox="0 0 640 480" width="100%" height="100%" style="position:absolute; inset:0; z-index:2;">
-                <!-- Outer ring -->
                 <circle id="outerRing" cx="320" cy="250" r="150"
                                 fill="none" stroke="rgba(255,255,255,.95)" stroke-width="18" />
 
-                <!-- Progress ring (trimmed via dashoffset) -->
                 <circle id="progressRing" cx="320" cy="250" r="150"
                                 fill="none" stroke="rgba(255,255,255,.95)" stroke-width="18"
                                 stroke-linecap="round"
                                 transform="rotate(-90 320 250)"/>
 
-                <!-- Tick marks container -->
                 <g id="ticks"></g>
 
-                <!-- Minute labels (5,10,15,20,25) -->
                 <g id="labels"></g>
 
-                <!-- Moving indicator (small dot on ring) -->
                 <circle id="indicator" r="7" fill="white" opacity=".98"></circle>
 
-                <!-- Text -->
                 <text x="320" y="250" text-anchor="middle" dominant-baseline="middle" class="time-text" id="timeText">25:00</text>
-                    <!-- Pomodoro label removed per request -->
 
-                <!-- Tomato leaf / top (moved later so leaves render on top and nudged higher by -10y and -20x; +50px higher requested) -->
-                     <!-- Tomato leaf / top (moved later so leaves render on top; adjusted down 20px) -->
                      <g transform="translate(300 51)">
                     <path d="M-70 10c30-55 60-55 90 0 30-55 60-55 90 0-10 40-55 62-90 38-35 24-80 2-90-38Z"
                                 fill="#A3D78A" opacity=".98"/>
@@ -56,7 +45,6 @@
             <button class="ghost" id="reset">Reset</button>
         </div>
 
-        <!-- tip removed -->
     </div>
 
     <script src="js/app.js"></script>

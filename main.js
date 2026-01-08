@@ -12,7 +12,6 @@ function createWindow() {
         }
     });
 
-    // Remove the default application menu (hides File/Edit/View...)
     Menu.setApplicationMenu(null);
 
     win.loadFile('src/index.html');

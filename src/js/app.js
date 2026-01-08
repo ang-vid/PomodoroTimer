@@ -1,4 +1,3 @@
-// Main app script extracted from index.html
 (() => {
     const svg = document.getElementById("svg");
     const ticksG = document.getElementById("ticks");
