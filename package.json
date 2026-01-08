@@ -15,6 +15,6 @@
   "author": "Your Name",
   "license": "MIT",
   "dependencies": {
-    "electron": "^latest"
+    "electron": "latest"
   }
 }

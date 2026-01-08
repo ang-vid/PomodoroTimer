@@ -1,13 +1,19 @@
-const { app, BrowserWindow } = require('electron');
+const { app, BrowserWindow, Menu } = require('electron');
 
 function createWindow() {
     const win = new BrowserWindow({
-        width: 500,
-        height: 500,
+        width: 510,
+        height: 510,
+        useContentSize: true,
+        resizable: false,
+        center: true,
         webPreferences: {
             preload: __dirname + '/src/preload.js'
         }
     });
+
+    // Remove the default application menu (hides File/Edit/View...)
+    Menu.setApplicationMenu(null);
 
     win.loadFile('src/index.html');
 }
